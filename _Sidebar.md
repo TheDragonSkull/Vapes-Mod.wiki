@@ -9,3 +9,5 @@
 * [Vape Expositor](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vape-Expositor)
 
 ### NPC
+
+* [Vape Shopkeeper](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vape-Shopkeeper)
