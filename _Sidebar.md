@@ -4,6 +4,8 @@
 
 ### Items
 
+* [Vapes](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vapes)
+
 ### Blocks
 
 * [Vape Expositor](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vape-Expositor)
