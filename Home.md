@@ -10,5 +10,5 @@ Here you can find all the information about the items, obtaining, npc and more.
 
 ## Download
 
-[![CurseForge Version](https://img.shields.io/curseforge/v/1253084?logo=curseforge&label=Version:%20&color=ff4d00)](https://www.curseforge.com/minecraft/mc-mods/thedragons-vapes)
+[![CurseForge Version](https://cf.way2muchnoise.eu/versions/1253084.svg)](https://www.curseforge.com/minecraft/mc-mods/thedragons-vapes)
 
