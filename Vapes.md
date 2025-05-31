@@ -4,7 +4,7 @@ Vapes provide a useful way to take advantage of the effects of Minecraft potions
 
 ### Obtaining:
 
-You can buy empty vapes from the new [Vape Catalog](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vape-Shopkeeper) block.
+You can buy empty vapes from the new [Vape Catalog](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vape-Catalog) block.
 
 You can also buy vapes from a wandering trader.
 
