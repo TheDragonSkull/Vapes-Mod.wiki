@@ -10,6 +10,7 @@
 ### Blocks
 
 * [Vape Expositor](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vape-Expositor)
+* [Vape Catalog](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vape-Catalog)
 
 ### NPC
 
