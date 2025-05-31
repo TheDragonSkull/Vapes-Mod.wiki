@@ -4,7 +4,7 @@
 
 ### Items
 
-* [Vapes](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vapes)
+* [Pen Model Vapes](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vapes)
 
 ### Blocks
 
