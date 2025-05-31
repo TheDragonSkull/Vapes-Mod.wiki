@@ -4,7 +4,7 @@ Disposable vapes are a cheaper but riskier option, having a fixed durability and
 
 ### Obtaining:
 
-You can buy disposable vapes from the new [Vape Catalog](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vape-Shopkeeper) block.
+You can buy disposable vapes from the new [Vape Catalog](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vape-Catalog) block.
 
 You can also buy vapes from a wandering trader.
 
