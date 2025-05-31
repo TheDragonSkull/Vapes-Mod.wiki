@@ -5,6 +5,7 @@
 ### Items
 
 * [Pen Model Vapes](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vapes)
+* [Pod Model Vapes (Disposable)](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Pod-Model-Vapes-(Disposable))
 
 ### Blocks
 
