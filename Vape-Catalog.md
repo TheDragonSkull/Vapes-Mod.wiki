@@ -2,6 +2,13 @@
 
 When interacted with, it opens a new UI in which you can select any offer you like and do the trade if the conditions are met.
 
+### Obtaining:
+
+It can only be found inside the new Vape Shops.
+
+![vape catalog](https://github.com/user-attachments/assets/086fe378-125e-4b38-829b-8227f1f7c7d4)
+
+
 ## Avaliable Offers:
 
 ### Pod Model List Offer:
