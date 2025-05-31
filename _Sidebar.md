@@ -17,3 +17,4 @@
 ### NPC
 
 * [Vape Shopkeeper](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vape-Shopkeeper)
+
