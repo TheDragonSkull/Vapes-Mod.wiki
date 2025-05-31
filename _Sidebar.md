@@ -2,6 +2,8 @@
 
 ### [Crafting Recipes](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Crafting-Recipes)
 
+### [Configs](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Configs)
+
 ### Items
 
 * [Pen Model Vapes](https://github.com/TheDragonSkull/Vapes-Mod/wiki/Vapes)
